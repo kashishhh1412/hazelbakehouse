@@ -1,0 +1,547 @@
+/*
+    Hazel's Bakehouse - style.css
+    Colour palette:
+    Raspberry  #C8154B  main colour (buttons, headings)
+    Baby Pink  #FDD0D1  cards and soft sections
+    Lemon      #FFF8B6  page background
+    Cocoa      #3B1F1A  body text and borders
+    White      #FFFFFF  form boxes
+    Mobile-first: base styles are for phones, media queries add tablet and desktop.
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Nunito", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #3B1F1A;
+    background-color: #FFF8B6;
+}
+
+h1, h2, h3 {
+    font-family: "Caveat", "Comic Sans MS", cursive;
+    color: #C8154B;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+h1 { font-size: 44px; }
+h2 { font-size: 32px; }
+h3 { font-size: 28px; }
+
+p {
+    margin-bottom: 12px;
+    max-width: 560px;  /* keeps lines around 40-60 characters */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+a { color: #C8154B; }
+
+::selection {
+    background-color: #C8154B;
+    color: #FFF8B6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 20px;
+    background-color: #FFF8B6;
+    border-bottom: 3px dashed #C8154B;
+}
+
+.brand {
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu-toggle, .theme-toggle {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 8px 14px;
+    border: 2px solid #3B1F1A;
+    border-radius: 20px;
+    background-color: #FDD0D1;
+    color: #3B1F1A;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: none;          /* hidden on mobile until ☰ is tapped */
+    list-style: none;
+    width: 100%;
+}
+
+.nav-links.open {
+    display: block;
+}
+
+nav {
+    order: 3;
+    width: 100%;
+}
+
+.nav-links a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #3B1F1A;
+    border-radius: 8px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: #C8154B;
+    color: #FFF8B6;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 14px 26px;
+    margin: 8px 0;
+    border: 2px solid #3B1F1A;
+    border-radius: 30px;
+    background-color: #C8154B;
+    color: #FFFFFF;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 #3B1F1A;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    background-color: #3B1F1A;
+    box-shadow: 2px 2px 0 #C8154B;
+}
+
+.btn:active {
+    box-shadow: none;
+}
+
+.btn-outline {
+    background-color: #FFF8B6;
+    color: #C8154B;
+}
+
+.btn-small {
+    font-size: 16px;
+    padding: 10px 18px;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ---------- Sections ---------- */
+.hero {
+    padding: 60px 0;
+    background-color: #FDD0D1;
+    border-bottom: 3px dashed #C8154B;
+}
+
+.hero h1 {
+    font-size: 46px;
+    max-width: 640px;
+}
+
+.hero-line {
+    font-size: 18px;
+}
+
+.page-title {
+    padding: 40px 0;
+    background-color: #FDD0D1;
+}
+
+.section {
+    padding: 50px 0;
+}
+
+.section-pink {
+    background-color: #FDD0D1;
+}
+
+.split {
+    display: grid;
+    gap: 30px;
+    align-items: center;
+}
+
+.text-link {
+    font-weight: 700;
+}
+
+.banner {
+    padding: 30px;
+    border: 3px dashed #C8154B;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+}
+
+/* ---------- Cards ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 20px 0;
+}
+
+.card {
+    padding: 16px;
+    background-color: #FFFFFF;
+    border: 2px solid #3B1F1A;
+    border-radius: 18px;
+    box-shadow: 6px 6px 0 #C8154B;
+    transition: background-color 0.2s;
+}
+
+.card:hover {
+    background-color: #FFF8B6;
+}
+
+.card img {
+    margin-bottom: 12px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.price {
+    display: inline-block;
+    font-weight: 700;
+    padding: 2px 12px;
+    border: 2px dashed #C8154B;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ---------- Menu filters ---------- */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 8px 16px;
+    border: 2px solid #3B1F1A;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    color: #3B1F1A;
+    cursor: pointer;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background-color: #C8154B;
+    color: #FFFFFF;
+}
+
+.gift-note {
+    font-weight: 700;
+}
+
+/* ---------- Gallery and lightbox ---------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.gallery-img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    cursor: pointer;
+    border: 3px solid #FFFFFF;
+}
+
+.gallery-img:hover {
+    border-color: #C8154B;
+}
+
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(59, 31, 26);
+    cursor: pointer;
+}
+
+.lightbox img {
+    max-height: 85vh;
+    border: 4px solid #FDD0D1;
+}
+
+/* ---------- Testimonial note ---------- */
+.note {
+    max-width: 520px;
+    padding: 26px;
+    margin: 20px 0;
+    background-color: #FFF8B6;
+    border: 2px solid #3B1F1A;
+    border-radius: 4px 22px 6px 18px;   /* uneven corners look like torn paper */
+    box-shadow: 5px 5px 0 #3B1F1A;
+}
+
+.note p:first-child {
+    font-family: "Caveat", cursive;
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.note-name {
+    font-weight: 700;
+}
+
+/* ---------- Story page ---------- */
+.story p::first-line {
+    font-weight: 700;
+}
+
+.story img {
+    max-width: 420px;
+    margin: 24px 0;
+}
+
+.steps {
+    padding-left: 24px;
+    font-size: 18px;
+}
+
+/* ---------- Tables ---------- */
+.info-table {
+    width: 100%;
+    max-width: 700px;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+.info-table th, .info-table td {
+    padding: 10px;
+    border: 2px solid #3B1F1A;
+    text-align: left;
+}
+
+.info-table th {
+    background-color: #C8154B;
+    color: #FFFFFF;
+}
+
+.info-table tbody tr:nth-of-type(2n) {
+    background-color: #FFF8B6;
+}
+
+/* ---------- Forms ---------- */
+.form-box {
+    max-width: 640px;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border: 2px solid #3B1F1A;
+    border-radius: 18px;
+}
+
+.order-form label, .form-label {
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.order-form input[type="text"],
+.order-form input[type="email"],
+.order-form input[type="number"] {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 12px;
+    border: 2px solid #3B1F1A;
+    border-radius: 10px;
+}
+
+.radio-label {
+    font-weight: 400;
+}
+
+.total {
+    font-size: 22px;
+    font-weight: 700;
+    color: #C8154B;
+}
+
+.form-message {
+    font-weight: 700;
+}
+
+/* ---------- Sticky WhatsApp button ---------- */
+.sticky-cta {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 15;
+    padding: 12px 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: #1E8E3E;
+    border: 2px solid #3B1F1A;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 3px 3px 0 #3B1F1A;
+}
+
+.sticky-cta:hover {
+    background-color: #3B1F1A;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    padding: 40px 20px 80px;
+    background-color: #3B1F1A;
+    color: #FFF8B6;
+}
+
+.footer h2 {
+    color: #FDD0D1;
+}
+
+.footer a {
+    color: #FFF8B6;
+}
+
+.footer-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    gap: 24px;
+}
+
+.copyright {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    font-size: 14px;
+}
+
+/* ---------- Dark mode (JavaScript adds class="dark" to body) ---------- */
+body.dark {
+    background-color: #2A1512;
+    color: #FFF8B6;
+}
+
+body.dark .navbar, body.dark .btn-outline {
+    background-color: #2A1512;
+}
+
+body.dark .nav-links a {
+    color: #FFF8B6;
+}
+
+body.dark .hero, body.dark .page-title, body.dark .section-pink {
+    background-color: #4A2620;
+}
+
+body.dark h1, body.dark h2, body.dark h3, body.dark a {
+    color: #FDD0D1;
+}
+
+body.dark .btn, body.dark .sticky-cta {
+    color: #FFFFFF;
+}
+
+body.dark .card, body.dark .banner, body.dark .order-form,
+body.dark .note, body.dark .info-table, body.dark .filter-btn {
+    background-color: #3B1F1A;
+    color: #FFF8B6;
+    border-color: #FDD0D1;
+}
+
+body.dark .info-table tbody tr:nth-of-type(2n) {
+    background-color: #4A2620;
+}
+
+/* ---------- Tablet: 768px and up ---------- */
+@media (min-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .split {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ---------- Desktop: 1000px and up ---------- */
+@media (min-width: 1000px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    nav {
+        order: 0;
+        width: auto;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 6px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        padding: 100px 0;
+    }
+}

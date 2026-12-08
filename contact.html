@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hazel's Bakehouse, Ajmer</title>
+    <!-- Google Fonts: Caveat for headings, Nunito for body text -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar: same on every page, current page has class="active" -->
+    <header class="navbar">
+        <a class="brand" href="index.html">Hazel's Bakehouse</a>
+        <button type="button" class="menu-toggle" id="menu-toggle">☰ Menu</button>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle">Dark mode</button>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Come Say Hello</h1>
+                <p class="hero-line">Find us near Ajmer Junction. Follow the smell of butter.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container card-grid">
+                <article class="card card-text">
+                    <h2>Call</h2>
+                    <a class="btn btn-small" href="tel:+918107888695">Call 81078 88695</a>
+                </article>
+                <article class="card card-text">
+                    <h2>WhatsApp</h2>
+                    <a class="btn btn-small" href="https://wa.me/918107888695">Chat with us</a>
+                </article>
+                <article class="card card-text">
+                    <h2>Visit</h2>
+                    <p>Railway Colony Road, near Ajmer Junction, Ajmer</p>
+                    <a class="btn btn-small" href="https://www.google.com/maps/search/?api=1&amp;query=Ajmer+Junction+Railway+Station">Open in Google Maps</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-pink">
+            <div class="container">
+                <h2>Opening hours</h2>
+                <table class="info-table">
+                    <thead>
+                        <tr><th>Day</th><th>Hours</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday</td><td>Closed (Maria sleeps)</td></tr>
+                        <tr><td>Tuesday to Saturday</td><td>8 AM to 9 PM</td></tr>
+                        <tr><td>Sunday</td><td>8 AM to 9 PM</td></tr>
+                        <tr><td>24 and 25 December</td><td>8 AM to 2 PM, pre-orders only</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container form-box">
+                <h2>Send us a message</h2>
+                <!-- [TO REPLACE] change the email after mailto: to your own email -->
+                <form action="mailto:yourname@gmail.com" class="order-form" id="contact-form">
+                    <label for="contact-name">Your name</label>
+                    <input type="text" id="contact-name" name="name" required minlength="2" maxlength="40">
+                    <label for="contact-email">Your email</label>
+                    <input type="email" id="contact-email" name="email" required>
+                    <label for="contact-msg">Your message</label>
+                    <input type="text" id="contact-msg" name="message" required minlength="5" maxlength="200">
+                    <button type="submit" class="btn">Send message</button>
+                    <p class="form-message" id="contact-message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky call-to-action button, visible on every page -->
+    <a class="sticky-cta" href="https://wa.me/918107888695">Order on WhatsApp</a>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h2>Hazel's Bakehouse</h2>
+                <p>Railway Colony Road, near Ajmer Junction, Ajmer, Rajasthan</p>
+            </div>
+            <div>
+                <h2>Talk to us</h2>
+                <p><a href="tel:+918107888695">Call 81078 88695</a></p>
+                <p><a href="https://wa.me/918107888695">WhatsApp us</a></p>
+            </div>
+            <div>
+                <h2>Follow us</h2>
+                <!-- [TO REPLACE] put your real social media links here -->
+                <p><a href="https://www.instagram.com/">Instagram</a></p>
+                <p><a href="https://www.facebook.com/">Facebook</a></p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Hazel's Bakehouse. Baking since 1962.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

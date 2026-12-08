@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Hazel's Bakehouse, Ajmer</title>
+    <!-- Google Fonts: Caveat for headings, Nunito for body text -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar: same on every page, current page has class="active" -->
+    <header class="navbar">
+        <a class="brand" href="index.html">Hazel's Bakehouse</a>
+        <button type="button" class="menu-toggle" id="menu-toggle">☰ Menu</button>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a class="active" href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle">Dark mode</button>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Our Menu</h1>
+                <p class="hero-line">Five things, made properly. Christmas cakes need a pre-order.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <!-- Filter buttons: JavaScript reads data-category to show or hide cards -->
+                <div class="filter-bar" id="filter-bar">
+                    <button type="button" class="filter-btn active" data-category="all">All</button>
+                    <button type="button" class="filter-btn" data-category="christmas">Christmas</button>
+                    <button type="button" class="filter-btn" data-category="croissant">Croissants</button>
+                    <button type="button" class="filter-btn" data-category="cookie">Cookies</button>
+                </div>
+                <div class="card-grid">
+                    <article class="card product-card" data-category="christmas">
+                        <img src="images/plum-cake.webp" alt="Hazel's Christmas plum cake" width="800" height="800">
+                        <h3>Hazel's Plum Cake</h3>
+                        <p>Rum-free, fruit soaked for weeks. 500g.</p>
+                        <p class="price">₹650</p>
+                        <a class="btn btn-small" href="order.html">Order this</a>
+                    </article>
+                    <article class="card product-card" data-category="croissant">
+                        <img src="images/butter-croissants.webp" alt="Golden butter croissants" width="800" height="800">
+                        <h3>Butter Croissant</h3>
+                        <p>Flaky, simple, still warm at 8 AM.</p>
+                        <p class="price">₹90</p>
+                        <a class="btn btn-small" href="order.html">Order this</a>
+                    </article>
+                    <article class="card product-card" data-category="croissant">
+                        <img src="images/loaded-croissants.webp" alt="Loaded croissants with toppings" width="800" height="800">
+                        <h3>Loaded Croissant</h3>
+                        <p>Pistachio, blueberry, Oreo or chocolate.</p>
+                        <p class="price">₹160</p>
+                        <a class="btn btn-small" href="order.html">Order this</a>
+                    </article>
+                    <article class="card product-card" data-category="cookie">
+                        <img src="images/cookies.webp" alt="Chunky choc-chip cookies" width="800" height="800">
+                        <h3>Chunky Cookie</h3>
+                        <p>Crisp edges, gooey middle.</p>
+                        <p class="price">₹70</p>
+                        <a class="btn btn-small" href="order.html">Order this</a>
+                    </article>
+                    <article class="card product-card" data-category="christmas">
+                        <img src="images/mixing-day.webp" alt="Cake Mixing Day" width="800" height="800">
+                        <h3>Cake Mixing Day Ticket</h3>
+                        <p>Sunday, 14 Dec. Includes a mini cake.</p>
+                        <p class="price">₹299</p>
+                        <a class="btn btn-small" href="order.html">Order this</a>
+                    </article>
+                </div>
+                <p class="gift-note">Ordering gift boxes for your office? <a href="https://wa.me/918107888695">Message us</a> for bulk prices.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky call-to-action button, visible on every page -->
+    <a class="sticky-cta" href="https://wa.me/918107888695">Order on WhatsApp</a>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h2>Hazel's Bakehouse</h2>
+                <p>Railway Colony Road, near Ajmer Junction, Ajmer, Rajasthan</p>
+            </div>
+            <div>
+                <h2>Talk to us</h2>
+                <p><a href="tel:+918107888695">Call 81078 88695</a></p>
+                <p><a href="https://wa.me/918107888695">WhatsApp us</a></p>
+            </div>
+            <div>
+                <h2>Follow us</h2>
+                <!-- [TO REPLACE] put your real social media links here -->
+                <p><a href="https://www.instagram.com/">Instagram</a></p>
+                <p><a href="https://www.facebook.com/">Facebook</a></p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Hazel's Bakehouse. Baking since 1962.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
